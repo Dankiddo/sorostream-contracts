@@ -10,6 +10,7 @@ This directory contains Architecture Decision Records (ADRs) for the SoroStream 
 | [ADR-0002](0002-stream-id-generation.md) | Monotonic counter for stream IDs | Accepted |
 | [ADR-0003](0003-storage-layout.md) | Storage layout and key encoding | Accepted |
 | [ADR-0004](0004-token-interface.md) | SAC token interface via `token::Client` | Accepted |
+| [ADR-0005](0005-stream-rate-stroops-per-second.md) | Stream rate represented as i128 stroops per second | Accepted |
 
 ## Creating a new ADR
 
